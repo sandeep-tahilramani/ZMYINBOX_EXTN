@@ -1,0 +1,1 @@
+jQuery.sap.declare("cross.fnd.fiori.inbox.ZCA_MY_INBOXExtension.Component");sap.ui.component.load({name:"cross.fnd.fiori.inbox",url:"/sap/bc/ui5_ui5/sap/CA_FIORI_INBOX"});this.cross.fnd.fiori.inbox.Component.extend("cross.fnd.fiori.inbox.ZCA_MY_INBOXExtension.Component",{metadata:{manifest:"json"}});
